@@ -27,8 +27,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '826518aff381ba1ffc23c35a75283b2cd9823bcb'
-      PROOF_PAGE: 'science/model.md'
+      CAPTURE_REVISION: 'e1acce7656f85ed41c72899d4152cb3b3c224309'
+      PROOF_PAGE: 'science/resistance.md'
     steps:
       - name: Check out validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
