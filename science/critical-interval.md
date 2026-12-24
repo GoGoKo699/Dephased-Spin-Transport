@@ -6,7 +6,7 @@ Here we compute those quantities for two networks and for a static operator obta
 
 ## The three operators
 
-Number the sites from 1 to $`N`$. Put $`V=e_1e_1^*`$ and let $`h`$ be real symmetric with zero diagonal and entries $`h_{ij}=|i-j|^{-3/2}`$ elsewhere. Use the Euclidean norm for site vectors and the Hilbert–Schmidt norm for matrices. Define
+Number the sites from 1 to $`N`$. Put $`V=e_{1}e_{1}^*`$ and let $`h`$ be real symmetric with zero diagonal and entries $`h_{ij}=|i-j|^{-3/2}`$ elsewhere. Use the Euclidean norm for site vectors and the Hilbert–Schmidt norm for matrices. Define
 
 ```math
 Bv=i[h,\mathrm{diag}(v)],\qquad K=V+B^*G^{-1}B.
@@ -140,11 +140,11 @@ Using $`G^{-1}-I=G^{-1}(I-G)`$ proves the hypothesis for the static fermionic op
 
 ## Residual of a sampled sine
 
-For every vector $`v`$ we claim the following dual estimate.
+For every vector $`v`$ we claim the following dual estimate (1).
 
 ```math
 |\langle v,(K-\nu_m\sigma I)f\rangle|
-\le C_m N^{-2}\sqrt{Q(v)}. \tag{1}
+\le C_m N^{-2}\sqrt{Q(v)}.
 ```
 
 First take the bare operator in the residual. The pin vanishes on $`f`$. Write $`H_r^{(p)}=\sum_{j=1}^r j^{-p}`$, $`H_r=H_r^{(1)}`$, with empty sums zero. Taylor expansion of the left and right jumps gives entry $`i`$ of $`N^{5/2}(K_{\rm b}-\nu_m\sigma I)f`$ as
@@ -219,6 +219,6 @@ Subtract $`a(0)=\nu/2`$ inside the sum. The constant part contributes $`\nu H_{N
 
 The common ingredient is the critical interval energy. The [spin resistance theorem](resistance.md) treats stationary current between two reservoirs with interior occupations. Long spin exchange and fermion hopping act differently when an occupied site lies between the endpoints. For example, a fermion hopping from 1 to 3 past an occupied site 2 acquires a minus sign. Ordinary spin exchange has a positive matrix element for positive coupling. The Jordan–Wigner parity string accounts for the difference.
 
-The [fermionic reset proof](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset) uses the controlled correction above and separately bounds the frequency dependence of the Schur complement, the other decay modes and the probability of nonvacuum output. Those steps are needed to pass from this static theorem to a reset time.
+The [fermionic reset proof](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/main/science/critical_reset.md) uses the controlled correction above and separately bounds the frequency dependence of the Schur complement, the other decay modes and [the probability of nonvacuum output](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/745e83f8b47ae3f75bbbb2e0a573e8f1bc5f4d44/science/extinction.md). Those steps are needed to pass from this static theorem to a reset time.
 
 [Power laws](power-laws.md) · [Overview](../README.md)
