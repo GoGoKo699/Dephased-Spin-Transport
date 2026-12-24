@@ -10,13 +10,13 @@ Section references point to [Landi, Poletti and Schaller’s review of boundary-
 
 Two reservoirs favor different occupations. Once the mean occupation at every site stops changing, a steady flow can still enter at one end and leave at the other. This makes particle transport measurable under sustained driving.
 
-No prerequisites · [Experiment](../science/model.md#the-experiment) · [` II.B](https://arxiv.org/pdf/2104.14350#page=4)
+No prerequisites · [Experiment](../science/model.md#the-experiment) · [§ II.B](https://arxiv.org/pdf/2104.14350#page=4)
 
 ### M02 · What moves across one edge?
 
 An exchange swaps an occupied site and an empty neighbor while preserving the total number of excitations. Its amplitude has a magnitude and a phase. On a loop, relative phases can affect how different routes interfere.
 
-Depends on M01 · [Spin exchange](../science/model.md#the-experiment) · [` II.D](https://arxiv.org/pdf/2104.14350#page=11)
+Depends on M01 · [Spin exchange](../science/model.md#the-experiment) · [§ II.D](https://arxiv.org/pdf/2104.14350#page=11)
 
 ### M03 · Which energy scales must stay bounded as the graph grows?
 
@@ -28,13 +28,13 @@ Depends on M02 · [Hamiltonian and bounds](../science/model.md#the-experiment)
 
 Injection and removal relax the spin toward a target occupation strictly between zero and one. The relaxation rate times the shortfall gives the incoming current. A finite current therefore requires a drop across the contact itself.
 
-Depends on M01, M02 · [Contact dynamics](../science/model.md#the-experiment) · [` II.B](https://arxiv.org/pdf/2104.14350#page=4)
+Depends on M01, M02 · [Contact dynamics](../science/model.md#the-experiment) · [§ II.B](https://arxiv.org/pdf/2104.14350#page=4)
 
 ### M05 · What does dephasing remove?
 
 Local phase noise damps off-diagonal matrix entries while preserving site occupations. For a spin, the coefficient of the phase-flip dissipator is one quarter of the coefficient of the number-projector dissipator. This conversion fixes the decay rate used for each bond.
 
-Depends on M02 · [Dephasing](../science/coherence.md#dephasing) · [` II.J, Eqs. 112–113](https://arxiv.org/pdf/2104.14350#page=23)
+Depends on M02 · [Dephasing](../science/coherence.md#dephasing) · [§ II.J, Eqs. 112–113](https://arxiv.org/pdf/2104.14350#page=23)
 
 ### M06 · Why is there a unique steady state with no zero eigenvalues?
 
@@ -46,13 +46,13 @@ Depends on M02, M04, M05 · [Stationary state](../science/model.md#why-the-stati
 
 The change of a site's occupation under exchange fixes the sign of each outward current. At stationarity the currents sum to zero at interior sites, while the net source and drain currents are equal and opposite. These are the constraints on a circuit flow.
 
-Depends on M04, M05, M06 · [Continuity](../science/model.md#current-and-contacts) · [` II.D](https://arxiv.org/pdf/2104.14350#page=11)
+Depends on M04, M05, M06 · [Continuity](../science/model.md#current-and-contacts) · [§ II.D](https://arxiv.org/pdf/2104.14350#page=11)
 
 ### M08 · What does resistance measure here?
 
 Resistance is the difference between reservoir occupations divided by the steady particle current, once that current is known to be positive. At fixed drive, linear resistance growth means current falls inversely with length. A time-dependent diffusion law requires further evidence.
 
-Depends on M07 · [Observable](../science/model.md#current-and-contacts) · [` IV.A](https://arxiv.org/pdf/2104.14350#page=33)
+Depends on M07 · [Observable](../science/model.md#current-and-contacts) · [§ IV.A](https://arxiv.org/pdf/2104.14350#page=33)
 
 ### M09 · Why does the reference conductance involve squared hopping?
 
@@ -76,7 +76,7 @@ Depends on M08, M09 · [Voltage principle](../science/resistance.md#one-state-tw
 
 Applying a quantum channel to two states cannot increase their relative entropy. If one state is fixed by the channel, the initial decrease measures entropy production for that process. This allows the contacts and dephasing to be treated separately.
 
-Depends on M04, M05, M06 · [Relative entropy](../science/coherence.md#a-budget-from-the-reservoirs) · [` II.E](https://arxiv.org/pdf/2104.14350#page=13)
+Depends on M04, M05, M06 · [Relative entropy](../science/coherence.md#a-budget-from-the-reservoirs) · [§ II.E](https://arxiv.org/pdf/2104.14350#page=13)
 
 ## Phase 2 · The research argument from local noise to global resistance
 
@@ -84,7 +84,7 @@ Depends on M04, M05, M06 · [Relative entropy](../science/coherence.md#a-budget-
 
 At stationarity the total entropy production equals the current times the difference in reservoir log odds. The Hamiltonian preserves entropy and the two boundary currents have opposite signs. This identity ties all dissipation to one measured current and fixes its direction.
 
-Depends on M07, M12 · [Reservoir balance](../science/coherence.md#a-budget-from-the-reservoirs) · [` II.E](https://arxiv.org/pdf/2104.14350#page=14)
+Depends on M07, M12 · [Reservoir balance](../science/coherence.md#a-budget-from-the-reservoirs) · [§ II.E](https://arxiv.org/pdf/2104.14350#page=14)
 
 ### M14 · How much of that production is already required at the contacts?
 
@@ -168,7 +168,7 @@ Depends on M02, M25 · [Loop phases](../science/examples.md#same-magnitudes-diff
 
 Exchange magnitudes comparable to an inverse power of distance have a bounded sum per site when the exponent exceeds one. Squaring doubles the decay exponent. Comparing trial voltage energies removes bounded variations in amplitudes and contact damping before any use of spatial symmetry.
 
-Depends on M03, M09, M11, M25 · [Interval law](../science/power-laws.md) · [` IV.E](https://arxiv.org/pdf/2104.14350#page=39)
+Depends on M03, M09, M11, M25 · [Interval law](../science/power-laws.md) · [§ IV.E](https://arxiv.org/pdf/2104.14350#page=39)
 
 ### M28 · Why is it legitimate to fold a cycle onto an interval?
 
