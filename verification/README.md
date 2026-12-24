@@ -30,3 +30,24 @@ The script checks the pair and entropy bounds and both energy estimates before a
 For each size, the script reflects a cycle of length twice the endpoint separation onto the interval, adding parallel conductances. Each original conductance is distance raised to the power −2α. The script compares opposite-site resistance from the cycle Laplacian, the odd Fourier modes and the folded Laplacian. It verifies the factor-four comparison with the interval for individual conductances and endpoint resistance.
 
 The finite cases check formulas and normalizations. They cannot establish asymptotic scaling.
+
+## Critical interval with one sink
+
+For the [mixed boundary spectrum](../science/critical-interval.md#mixed-boundary-spectrum), run the additional NumPy check from this directory.
+
+```sh
+python3 critical_interval.py
+```
+
+The script uses 32-point Gauss–Legendre quadrature in each variable to integrate the squared sine increments directly. It checks the constant term (−2.2513835418), the limiting slow weight (0.8105694691) and the limiting total at the proposed time (1.2791649223).
+
+For 8, 32, 128 and 256 sites the script adds edge forms, checks the sampled sine energy by an exact finite trigonometric sum and diagonalizes both networks. The reference triples come from the weighted Laplacian calculation in [Noise-Assisted Fermionic Reset](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset). At 256 sites the expected values are
+
+| Network | First rate times size squared | Normalized weight | Second rate divided by first |
+| --- | ---: | ---: | ---: |
+| Bare | 22.42739709 | 0.87086450 | 8.92154593 |
+| Contact damping | 21.99640449 | 0.87581043 | 8.96842501 |
+
+At 4 and 8 sites, eliminating all off-diagonal matrix units directly must reproduce the static Schur complement built in a Hermitian basis. The negative control omits the coherent correction and must give a Frobenius error above 0.001. The observed errors are about 4.57 and 9.03.
+
+The absolute tolerance is 2e−8 for spectral triples and 2e−10 for all other equalities, with zero relative tolerance. The script writes no files. These tests check finite normalizations and the static elimination. The uniform spectral estimates and the distinction between static and dynamical rates require the proofs.

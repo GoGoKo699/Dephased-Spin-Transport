@@ -84,4 +84,6 @@ The first mode gives the lower bound $`n/\log(en)`$. Up to $`\sqrt n`$ the logar
 
 This conclusion fixes the order of the steady current for each fixed bias. A space-time scaling limit, a limiting prefactor, and the behavior of a joint limit with vanishing dephasing require separate arguments.
 
+For a single killing site and an unconstrained far end, the [mixed-boundary calculation](critical-interval.md) uses the same folding estimate to identify the low spectrum of the inverse-cube form.
+
 [Next · Examples and limits](examples.md) · [Overview](../README.md)
