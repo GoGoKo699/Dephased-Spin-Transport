@@ -1,0 +1,35 @@
+# Dephased Spin Transport
+
+For the physical question, scaling table and study routes start at README.md.
+For the exact theorem read science/resistance.md alongside science/model.md.
+Resistance is the difference of imposed occupations divided by the stationary
+particle current in a connected spin-1/2 graph with two local contacts.
+
+## Reading by question
+
+- Which graph and rates? science/model.md fixes the number dephasing convention,
+  proves full support and uniqueness, and defines contact damping and resistance.
+- Why does the comparison survive many long links? science/coherence.md proves
+  the entropy inequality and a joint bound on all pair overlaps of sqrt(rho).
+- How do occupations and currents bound resistance? science/resistance.md
+  gives both variational tests, constants and the classical solution cost.
+- Why N/log N? science/power-laws.md treats opposite ends of an interval,
+  compares the folded cycle, and estimates its odd Fourier sum.
+- Can phases change the answer? science/examples.md gives a detuned dimer,
+  a triangle with flux and a bridge versus a bypass.
+- Which predictions are inherited? references/RELATED_WORK.md and
+  references/references.bib distinguish earlier scaling, Zeno and chain results
+  from the uniform two-sided comparison at finite bias.
+- For study use learning/MILESTONES.md and learning/LANDI_BRIDGE.md with
+  Landi, Poletti and Schaller, arXiv:2104.14350v4.
+- To reproduce the finite checks run python3 verification/run_all.py from the
+  root. See verification/README.md and verification/expected.json.
+
+## Scope
+
+Uniformity requires fixed positive dephasing and contact rates, distinct
+interior reservoir densities, bounded absolute hopping sums per site, and
+bounded energy change per exchange. The comparison allows arbitrarily weak
+nonzero edges and complex phases. On the power-law interval alpha exceeds one.
+Take stationarity at each finite size first. Exact prefactors, dynamics, zero
+noise and fully polarized contacts lie outside the general guarantee.
