@@ -22,7 +22,7 @@ B=\max_x\sum_y |t_{xy}|,
 \Delta=\max_{\eta\sim\eta'} |V(\eta)-V(\eta')|.
 ```
 
-Here $`V`$ is real and diagonal in the occupation basis. Adjacent configurations exchange a zero and a one along one edge. Only the **energy change** enters. For example, if $`V=\sum_x h_x n_x+\sum_{x\lt y}U_{xy}n_xn_y`$, then $`\Delta\le 2\max_x|h_x|+2\max_x\sum_y|U_{xy}|`$ with symmetric coefficients and zero diagonal. Higher-body terms are allowed too.
+Here $`V`$ is real and diagonal in the occupation basis. Adjacent configurations exchange a zero and a one along one edge. Only the **energy change** enters. For example, if $`V=\sum_x h_{x} n_{x}+\sum_{x\lt y}U_{xy}n_xn_y`$, then $`\Delta\le 2\max_x|h_{x}|+2\max_x\sum_y|U_{xy}|`$ with symmetric coefficients and zero diagonal. Higher-body terms are allowed too.
 
 For a jump $`L`$, write $`\mathcal D[L]\rho=L\rho L^\dagger-\{L^\dagger L,\rho\}/2`$. The density matrix evolves by
 
@@ -80,4 +80,4 @@ R_{\rm net}=R_c+R_{\rm eff}(a,b;w).
 
 This choice is exact for a resonant dimer. In a larger graph, coherent paths generally change the answer. The task is to bound their combined effect.
 
-[Overview](../README.md)
+[Next · Entropy and pair coherences](coherence.md) · [Overview](../README.md)
