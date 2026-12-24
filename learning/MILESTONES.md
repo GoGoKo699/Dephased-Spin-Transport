@@ -1,6 +1,6 @@
 # From a single spin exchange to the resistance of a network
 
-The first 12 targets establish the measurement and the two mathematical tools it needs, entropy production and electrical network theory. The remaining 18 follow the research argument. More space goes to this phase because the same estimate on quantum coherence must control two different quantities, currents and occupation differences, before it can predict how resistance grows.
+The first 12 targets establish the measurement and the two mathematical tools it needs, entropy production and electrical network theory. The remaining 18 follow the research argument. More space goes to this phase because the same estimate on quantum coherence must control two different quantities, currents and occupation differences, before it can predict how resistance grows. The last targets connect the critical energy to a distinct one-sink spectral problem.
 
 Section references point to [Landi, Poletti and Schaller’s review of boundary-driven quantum systems](https://arxiv.org/abs/2104.14350v4). Each question pairs an idea with its role in the argument. The listed dependencies are direct prerequisites.
 
@@ -176,14 +176,18 @@ Reflection preserves the opposite terminals and averaging cannot raise the volta
 
 Depends on M11, M27 · [Cycle comparison](../science/power-laws.md#folding-a-cycle)
 
-### M29 · Why do only odd Fourier modes contribute?
+### M29 · How do the boundaries select the modes?
 
 For opposite terminals, the source and drain cancel on even modes and reinforce on odd ones. Resistance sums the inverse eigenvalues of the surviving modes with a normalization set by the cycle length. The longest wavelengths carry the largest contributions.
 
-Depends on M25, M28 · [Fourier modes](../science/power-laws.md#the-low-frequencies)
+One absorbing end changes the question. A folded cycle with doubled endpoints controls fluctuations, while the pin fixes the left value. The free end has zero limiting slope. The lowest normalized sine therefore completes a quarter period across the interval. Its squared overlap with a constant approaches 8/π².
+
+Depends on M25, M28 · [Mixed spectrum](../science/critical-interval.md#mixed-boundary-spectrum) · [Fourier modes](../science/power-laws.md#the-low-frequencies)
 
 ### M30 · Why does an exchange exponent of three halves produce a logarithm?
 
 At that exponent, conductance decays as inverse distance cubed. Each doubling of distance below a wavelength contributes comparable weight. Summing the odd modes gives resistance of order length divided by its logarithm. Below the threshold the power of length is twice the exchange exponent minus two. Above it resistance grows linearly.
 
-Depends on M08, M27, M29 · [Critical sum](../science/power-laws.md#summing-the-resistance) · [Scope](../science/examples.md#scope-of-the-result)
+For the single sink this same logarithm multiplies the slow rate. Controlling the residual of a sampled sine gives the additive constant that a comparison up to factors cannot see. The fermionic channel needs an additional dynamical estimate and a count argument. Long-range spin exchange does not inherit the fermionic cutoff.
+
+Depends on M08, M27, M29 · [Rate correction](../science/critical-interval.md#resolving-the-constant-term) · [Critical sum](../science/power-laws.md#summing-the-resistance) · [Scope](../science/examples.md#scope-of-the-result)

@@ -15,6 +15,9 @@ particle current in a connected spin-1/2 graph with two local contacts.
   gives both variational tests, constants and the classical solution cost.
 - Why N/log N? science/power-laws.md treats opposite ends of an interval,
   compares the folded cycle, and estimates its odd Fourier sum.
+- What survives with one absorbing end? science/critical-interval.md derives
+  the mixed-boundary spectrum and the static fermionic correction. The
+  time-dependent quantum conclusion belongs to Noise-Assisted-Fermionic-Reset.
 - Can phases change the answer? science/examples.md gives a detuned dimer,
   a triangle with flux and a bridge versus a bypass.
 - Which predictions are inherited? references/RELATED_WORK.md and
@@ -23,7 +26,8 @@ particle current in a connected spin-1/2 graph with two local contacts.
 - For study use learning/MILESTONES.md and learning/LANDI_BRIDGE.md with
   Landi, Poletti and Schaller, arXiv:2104.14350v4.
 - To reproduce the finite checks run python3 verification/run_all.py from the
-  root. See verification/README.md and verification/expected.json.
+  root. Also run python3 verification/critical_interval.py for one sink.
+  See verification/README.md and verification/expected.json.
 
 ## Scope
 

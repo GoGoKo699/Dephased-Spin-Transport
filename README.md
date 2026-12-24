@@ -22,6 +22,17 @@ Connect the reservoirs to opposite ends of an interval of $`N`$ spins and let th
 
 At the threshold the current is larger by a factor of order $`\log N`$ than on a uniform nearest-neighbor chain. Each doubling of the jump length contributes a comparable amount to the long-wavelength response. This logarithm survives diagonal interactions and arbitrary exchange phases.
 
+## What if only one end absorbs?
+
+The [critical interval theorem](science/critical-interval.md) gives the slow spectrum when the inverse-cube network has one unit sink and a free opposite end. The lowest rate and its weight in the mean density from a uniform start satisfy
+
+```math
+N^2\mu_1=\frac{\pi^2}{2}\log N-2.25138354\ldots+O(1/\log N),
+\qquad w_N\to\frac8{\pi^2}.
+```
+
+[Noise-Assisted Fermionic Reset](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset) uses this estimate to [derive the actual covariance decay](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/05f02c7ce166eebb1907e4c615e8a26afb467584/science/critical_reset.md) and the half-diamond cutoff at $`2N^2/\pi^2`$ with a window of order $`N^2/\log N`$. The time scale follows because the initial count is extensive and needs about $`\log N`$ decay times to reach order one. The shared object is the interval energy. A fermion hopping past an occupied site acquires a parity sign absent from ordinary spin exchange.
+
 ## How the comparison works
 
 The reservoirs supply a finite rate of entropy production. This limits the total coherence available to carry currents. The same bound limits the occupation differences that interactions and interference can sustain. Applying the two variational principles of electrical networks then bounds resistance from both sides.
@@ -35,8 +46,9 @@ Given the hoppings, rates, occupations and a bound on the energy change, a singl
 3. [Resistance theorem](science/resistance.md) uses currents as a trial flow and occupations as a trial voltage.
 4. [Power laws](science/power-laws.md) derives the three regimes by folding a cycle and summing its odd Fourier modes.
 5. [Examples and limits](science/examples.md) separates changes in prefactor from a change in size dependence.
+6. [One absorbing end](science/critical-interval.md) resolves the critical rate and its constant term for a separate boundary problem.
 
-[Related work](references/RELATED_WORK.md) and the [bibliography](references/references.bib) trace the earlier strong-noise reductions, chain results and scaling predictions. The comparison here concerns stationary particle transport at each fixed positive dephasing rate. It leaves the dynamical scaling limit and the exact transport coefficient open.
+[Related work](references/RELATED_WORK.md) and the [bibliography](references/references.bib) trace the earlier strong-noise reductions, chain results and scaling predictions. The comparison here concerns stationary particle transport at each fixed positive dephasing rate. The dynamical scaling limit and exact transport coefficient for the interacting spin system remain open.
 
 ## Study and verification
 
@@ -46,9 +58,10 @@ With Python 3.10+ and NumPy 1.24+, run this command from the repository root.
 
 ```sh
 python3 verification/run_all.py
+python3 verification/critical_interval.py
 ```
 
-The [finite checks](verification/README.md) solve small stationary quantum systems and compare interval, folded and Fourier network calculations with [numerical references](verification/expected.json). The analytical arguments establish the size-uniform estimates.
+The [finite checks](verification/README.md) solve small stationary quantum systems and compare interval, folded and Fourier network calculations with [numerical references](verification/expected.json). The [single-sink checks](verification/critical_interval.py) also test the continuum constant, spectral weights and static elimination of coherences. The analytical arguments establish the size-uniform estimates.
 
 ## Purpose and contact
 

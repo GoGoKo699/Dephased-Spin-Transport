@@ -32,3 +32,9 @@ The spin problem differs from quadratic fermion hopping even before adding diago
 The [review by Landi, Poletti and Schaller](https://arxiv.org/abs/2104.14350v4) introduces the master equations used in the [study guide](../learning/LANDI_BRIDGE.md).
 
 [BibTeX references](references.bib)
+
+## One absorbing boundary
+
+The [critical interval calculation](../science/critical-interval.md) uses the inverse-cube singularity discussed above. A stationary comparison up to factors cannot resolve the additive term in the scaled rate. We obtain it by estimating the residual of sampled mixed-boundary modes, including the static correction from eliminating coherences.
+
+[The long-range reset theorem](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/05f02c7ce166eebb1907e4c615e8a26afb467584/science/critical_reset.md) controls the frequency-dependent problem and the nonnormal transient. [Particle counting and the reference bound](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/05f02c7ce166eebb1907e4c615e8a26afb467584/science/extinction.md) connect the covariance to a Poisson limit and a half-diamond error curve. The physical hopping there is fermionic. Neither the vacuum boundary nor the parity sign is part of the two-terminal spin comparison.

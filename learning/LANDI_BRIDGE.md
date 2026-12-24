@@ -35,6 +35,18 @@ Read [IV.A](https://arxiv.org/pdf/2104.14350v4#page=33) and [IV.E](https://arxiv
 
 For the [long-range interval](../science/power-laws.md), a jump of length $`r`$ enters the long-wavelength gradient energy with a factor proportional to $`r^2`$. At the threshold its conductance falls as $`r^{-3}`$. The resulting harmonic sum explains why a logarithm appears. Folding the cycle and summing the Fourier modes turns this intuition into a bound for actual endpoint driving.
 
+## From resistance to the last surviving particles · M28–M30
+
+Read [III.B](https://arxiv.org/pdf/2104.14350v4#page=28) for closed covariance equations, then revisit the dimer. Leave only the left loss port, with rate one. At unit number dephasing the off-diagonal damping is now 3/2. The static conductance is 4/3. For the bare network it would be 2. With one absorbing end, a network of conductance $`g`$ has the matrix
+
+```math
+\begin{pmatrix}1+g&-g\\-g&g\end{pmatrix}.
+```
+
+Its lowest eigenvalue is $`(1+2g-\sqrt{1+4g^2})/2`$. The two choices of conductance give different finite answers. On longer chains, coherences also couple to one another. The [shift estimate](../science/critical-interval.md#what-becomes-of-the-coherences) explains why their feedback on a smooth mode is too small to affect even the constant term in the scaled rate.
+
+The left sink forces the limiting density mode to vanish there. The free end permits a flat slope. This selects a quarter sine, whose squared average fixes the weight from a uniform start. [The fermionic application](https://github.com/GoGoKo699/Noise-Assisted-Fermionic-Reset/blob/05f02c7ce166eebb1907e4c615e8a26afb467584/science/critical_reset.md) needs that weight as well as the rate. Replacing the quantum dynamics by a classical walk at every time would skip the step that bounds the rest of the propagator.
+
 The review supplies the physical background. The simultaneous pair estimate and the finite-drive circuit comparison are derived here. See [related work](../references/RELATED_WORK.md) for earlier predictions of transport exponents and the inverse-cube singularity.
 
 [Overview](../README.md) · [Milestones](MILESTONES.md) · [Finite checks](../verification/README.md)
