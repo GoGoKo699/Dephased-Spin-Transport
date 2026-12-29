@@ -37,3 +37,10 @@ bounded energy change per exchange. The comparison allows arbitrarily weak
 nonzero edges and complex phases. On the power-law interval alpha exceeds one.
 Take stationarity at each finite size first. Exact prefactors, dynamics, zero
 noise and fully polarized contacts lie outside the general guarantee.
+
+## An entropy-production law for many reservoirs
+
+With many contacts, [the minimum network energy at the reservoir log odds](science/extension.md) bounds stationary entropy production from both sides. On bounded-degree graphs the comparison constants are independent of how many reservoirs drive the spins. The result concerns their total dissipation, allowing different currents in individual leads.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

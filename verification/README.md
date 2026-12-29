@@ -51,3 +51,7 @@ For 8, 32, 128 and 256 sites the script adds edge forms, checks the sampled sine
 At 4 and 8 sites, eliminating all off-diagonal matrix units directly must reproduce the static Schur complement built in a Hermitian basis. The negative control omits the coherent correction and must give a Frobenius error above 0.001. The observed errors are about 4.57 and 9.03.
 
 The absolute tolerance is 2e−8 for spectral triples and 2e−10 for all other equalities, with zero relative tolerance. The script writes no files. These tests check finite normalizations and the static elimination. The uniform spectral estimates and the distinction between static and dynamical rates require the proofs.
+
+## An entropy-production law for many reservoirs
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
