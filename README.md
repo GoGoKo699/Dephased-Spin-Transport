@@ -10,6 +10,12 @@ c\,R_{\rm net}\le R\le C\,R_{\rm net}.
 
 The constants can depend on those bounds, the dephasing rate, the contact rates and the two fixed reservoir occupations strictly between zero and one. The result allows complex hopping phases and arbitrarily weak links.
 
+## An entropy-production law for many reservoirs
+
+With many contacts, [the minimum network energy at the reservoir log odds](science/extension.md) bounds stationary entropy production from both sides. On bounded-degree graphs the comparison constants are independent of how many reservoirs drive the spins. The result concerns their total dissipation, allowing different currents in individual leads.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## What happens on a long chain?
 
 Connect the reservoirs to opposite ends of an interval of $`N`$ spins and let the magnitude of every exchange be comparable to $`r^{-\alpha}`$ at distance $`r`$.

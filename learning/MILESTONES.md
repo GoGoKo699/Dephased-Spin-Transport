@@ -191,3 +191,9 @@ At that exponent, conductance decays as inverse distance cubed. Each doubling of
 For the single sink this same logarithm multiplies the slow rate. Controlling the residual of a sampled sine gives the additive constant that a comparison up to factors cannot see. The fermionic channel needs an additional dynamical estimate and a count argument. Long-range spin exchange does not inherit the fermionic cutoff.
 
 Depends on M08, M27, M29 · [Rate correction](../science/critical-interval.md#resolving-the-constant-term) · [Critical sum](../science/power-laws.md#summing-the-resistance) · [Scope](../science/examples.md#scope-of-the-result)
+
+## Apply the final milestone
+
+**Test a third reservoir.** On a resonant three-site path with symmetric couplings, equal contact strengths and occupations 0.8, 0.5, 0.2, symmetry places the middle network node at log odds zero. Its contact contributes zero current to the classical calculation, although the minimum energy is positive. Identify the step in the proof that compares only the sum of current–voltage products.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
